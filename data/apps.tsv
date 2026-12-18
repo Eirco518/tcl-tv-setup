@@ -1,0 +1,9 @@
+package	label	versionName	versionCode	apk_file	sha256	source_note
+com.tcl.cyberui	TCL CyberUI 桌面 (default launcher)	7.5.00.6819.ce498c7	-	com.tcl.cyberui.apk	46afbc842be7ffd5cba0ae7be0e14df2fcc38ae4c959a7ce00326f6961d7d3bb	system launcher update in /data/app; stock 7.2.60 in /system/priv-app
+com.amazon.firetv.youtube	YouTube (Fire TV)	1.5.178.0	10501780	com.amazon.firetv.youtube.apk	cc0024c18ca768f86bd2bd41198298c0258aad0d859dd462bf5f482385d76182	third-party, pulled from TV
+com.android.tvremoteime	TV Remote IME 输入法	1.4.1	11	com.android.tvremoteime.apk	efc2a38f6fa0b74044d1a3447294b2c85edead5e2f9b496f1511718d6918dd1b	third-party, pulled from TV
+com.github.tvbox.osc.jun	TVBox 俊版	20260730-2340	1	com.github.tvbox.osc.jun.apk	ddfe9efbfd048b2c4d8f2eda134bc9c78ebf6211f23cdc47368a5a0ae953283e	third-party, pulled from TV; needs own source config after restore
+com.github.tvbox.osc	TVBox	20221202-1734	1	com.github.tvbox.osc.apk	61bf61075abf00194b5eab82d91234ac6c173726e176a2d1a42425c9d7f7233f	third-party, pulled from TV; needs own source config after restore
+app.orchard.tv	Orchard TV 屏保 (aerial screensaver)	1.84-guard	114	app.orchard.tv.apk	189026ef636f39b716fc7778669bb590607fcf5f19d79da6800d70db043dd71d	third-party, pulled from TV
+com.dh.myembyapp	MyEmby	0.3.1-alpha1	31	com.dh.myembyapp.apk	5dde24a052fdb8b960393c8d715c0fa4a53b1d96c468cf111602324178c83491	third-party, pulled from TV; server login needed after restore
+org.jellyfin.androidtv	Jellyfin Android TV	0.19.9	190999	org.jellyfin.androidtv.apk	a3f692fb51d1c59e6b6deb074fdd8e34b90aa544a2550f45e61a267057f7361f	third-party, pulled from TV; server login needed after restore
